@@ -2,10 +2,6 @@
 import java.util.List;
 
 public class Tutorial {
-
-    
-
-    // static for now, will be changed later
     public static void displayTutorial() {
         OceanGrid g = new OceanGrid();
 
