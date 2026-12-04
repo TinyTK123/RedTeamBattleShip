@@ -1,6 +1,6 @@
 public class Cell {
-    CellState cellstate = CellState.EMPTY;
-    Ship ship;
+    private CellState cellstate = CellState.EMPTY;
+    private Ship ship;
 
     public CellState getCellstate() {
         return cellstate;
